@@ -1,0 +1,33 @@
+{
+  "name": "orbyt-controller",
+  "version": "1.0.0",
+  "description": "Local control app for Wi-Fi media display device (TCP + FTP)",
+  "main": "dist/main/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:main\" \"npm run dev:renderer\"",
+    "dev:main": "tsc -p tsconfig.node.json && electron dist/main/index.js",
+    "dev:renderer": "vite",
+    "build": "tsc -p tsconfig.node.json && vite build",
+    "start": "electron dist/main/index.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@types/sharp": "^0.31.1",
+    "basic-ftp": "^5.0.5",
+    "electron-store": "^8.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "react-devtools": "^7.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  }
+}
